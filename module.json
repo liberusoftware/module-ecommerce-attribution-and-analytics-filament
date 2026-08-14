@@ -1,0 +1,34 @@
+{
+    "name": "ecommerce-attribution-and-analytics-filament",
+    "version": "0.1.0",
+    "description": "The operator's workspace over what was observed: events, funnels, segments, rollups, forwarding and reconciliation.",
+    "category": "presentation",
+    "provider": "Liberu\\Ecommerce\\AttributionAnalytics\\Filament\\AttributionAnalyticsFilamentServiceProvider",
+    "requires": {
+        "packages": {
+            "liberusoftware/ecommerce-attribution-and-analytics": "^0.1"
+        }
+    },
+    "presentation": {
+        "filament": {
+            "admin": [
+                "Liberu\\Ecommerce\\AttributionAnalytics\\Filament\\AttributionAnalyticsPlugin"
+            ]
+        }
+    },
+    "features": [
+        "A read-only event stream with no edit path and no delete path anywhere",
+        "Nothing shopper-typed is searchable or filterable, because filter state persists into the URL",
+        "Funnel definitions built from registered event names, measured live over a stated window",
+        "A funnel completion rate rendered as not measured rather than as zero per cent",
+        "Segment definitions with criteria built from the operator vocabulary, never SQL",
+        "Failed segment calculations listed with the criterion that was unavailable and why",
+        "Rollups stamped with the range, timezone and moment they were computed, never refreshed silently",
+        "Forwarding intents rendered as no transport bound rather than as zero forwarded",
+        "Reconciliation findings recorded against a period and a destination and never closed",
+        "The event name registry with the retention window each name is pruned on",
+        "Pruning and segment calculation run for the panel's own merchant and no other",
+        "Erasure offered as redaction only, which keeps the event and its rollup contribution",
+        "Every unpublished Filament ability forced closed by name, per resource and per relation manager"
+    ]
+}
